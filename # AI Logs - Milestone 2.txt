@@ -1,0 +1,25 @@
+# AI Logs - Milestone 2
+
+We used two AI tools in this milestone: Claude and Gemini.
+
+| File | Tool | Version | Dates |
+|---|---|---|---|
+| claude_transcripts.pdf | Claude | Opus 5.6 | 25-26 Dec 2026 |
+| gemini_transcripts.pdf | Gemini | Auto | 25-26 Dec 2026 |
+
+The PDFs have screenshots of our chats
+
+## How we used Claude
+- Screenshot 1: we asked it to check our notebook. It found that the UK is counted twice in the new API data, and that our neighbours code only matched the first neighbour. We fixed the neighbours code by using split(", ").
+- Screenshot 2: we asked if we could use a countplot.
+- Screenshot 3: we asked if we need to save our data to a CSV file.
+
+## How we used Gemini
+- Screenshot 1: it helped us fix the labels on our chart.
+- Screenshot 2: it gave us the first version of our dashboard (app.py).
+- Screenshot 3: it helped us fix an error when we ran the dashboard. The file was saved as a notebook instead of a Python file.
+
+## What we decided ourselves
+- We didn't use GDP because it needed an outside source.
+- We kept all 258 records from the API.
+- We chose distance from the equator for question 3 because we wanted to use one of our new features.
